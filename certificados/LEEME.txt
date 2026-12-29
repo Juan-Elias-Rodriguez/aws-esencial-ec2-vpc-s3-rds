@@ -1,1 +1,3 @@
-Certificado del curso 'AWS esencial: S3 y RDS': pendiente de agregar.
+Certificados de los dos cursos de Coderhouse (ambos del 29 de diciembre de 2026):
+- AWS esencial: EC2 y VPC en la nube
+- AWS esencial: almacenamiento con S3 y RDS

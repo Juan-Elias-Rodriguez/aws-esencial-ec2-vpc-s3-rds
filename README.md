@@ -8,7 +8,7 @@ Trabajos de dos cursos de Coderhouse sobre Amazon Web Services, realizados en di
 |---|---|---|---|
 | `curso-1-ec2-vpc` | AWS esencial: EC2 y VPC en la nube | EC2 segura con rol IAM, VPC segmentada, arquitectura y observabilidad, entrega final | 99%, 96%, 84%, 87% |
 | `curso-2-s3-rds` | AWS esencial: S3 y RDS | Propuesta S3, RDS frente a base autogestionada, volumen EBS, proyecto final | 92%, 96%, 97%, 97% |
-| `certificados` | Certificados de los cursos | EC2 y VPC agregado; S3 y RDS pendiente | |
+| `certificados` | Certificados de los cursos | Certificados de ambos cursos agregados (EC2 y VPC; almacenamiento con S3 y RDS) | |
 
 ## Caso de estudio
 
